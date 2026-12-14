@@ -6,7 +6,7 @@
 ## Crear y configurar el archivo .env basado en .env.example
 PORT=3000
 NODE_ENV=development
-MONGODB_URI=mongodb+srv://USUARIO:CLAVE@HOST/reservas_salas_u13?retryWrites=true&w=majority
+MONGODB_URI=mongodb+srv://USUARIO:CLAVE@HOST/reservas_salas_u14?retryWrites=true&w=majority
 SESSION_SECRET=
 
 ## comprobación y Ejecución
