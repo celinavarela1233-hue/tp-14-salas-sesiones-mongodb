@@ -1,0 +1,18 @@
+<header class="encabezado">
+  <a class="marca" href="/">
+    <span>Reserva de salas</span>
+  </a>
+  <nav aria-label="Navegación principal">
+    <a href="/reservas">Reservas</a>
+    <% if (usuario) { %>
+      <a href="/reservas/nuevo">Nueva reserva</a>
+      <span>Sesión: <%= usuario.email %></span>
+      <form action="/auth/salir" method="post">
+        <button type="submit">Cerrar sesión</button>
+      </form>
+    <% } else { %>
+      <a href="/auth/registro">Crear cuenta</a>
+      <a href="/auth/login">Iniciar sesión</a>
+    <% } %>
+  </nav>
+</header>

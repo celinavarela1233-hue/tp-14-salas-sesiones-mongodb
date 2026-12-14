@@ -1,0 +1,31 @@
+{
+  "name": "tp-14-salas-sesiones-mongodb",
+  "version": "1.0.0",
+  "description": "tp-14-salas-sesiones-mongodb",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "format": "prettier --write src scripts",
+    "format:check": "prettier --check src scripts",
+    "lint": "eslint src scripts",
+    "check": "npm run format:check && npm run lint"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "connect-mongo": "5.1.0",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-ejs-layouts": "^2.5.1",
+    "express-session": "1.18.2",
+    "mongoose": "^8.8.1",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.14.0",
+    "eslint": "^9.14.0",
+    "prettier": "^3.3.3"
+  }
+}
